@@ -23,7 +23,7 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/92afa1cc-7bfc-495d-acad-041c8321e8c1" />
  <br><br>
-link here (wip)
+[![lala](stars.png)](https://hirru.atabook.org/)
 </a>
   <p align="center">
  link here (wip)
