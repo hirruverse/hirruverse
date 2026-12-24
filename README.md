@@ -1,5 +1,5 @@
 <img alt="divider" src="https://github.com/user-attachments/assets/647445f9-2b45-40b7-801d-5027a42e6433" />
- $\large{\textsf{════════════════════════════════════}}$
+ $\large{\textsf{text}}$
 ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　$\large{\textsf{✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　}}$
 $\large{\textsf{︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹}}$
 <p align="center">
