@@ -1,7 +1,6 @@
 <p align="center">
 $\color{#9c3734}{\textsf{- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 𝘤𝘰𝘮𝘱𝘶𝘵𝘦𝘳𝘴 / 𝘭𝘢𝘱𝘵𝘰𝘱 -}}$
 </p>
-<br><br>
 <img alt="divider" src="https://github.com/user-attachments/assets/2c5de782-8098-4fe0-ac12-11d1f263546d" />
 <p align="center">
 $\Large\color{#C7E4DC}{\textsf{════════════════════════════════════════════════════════════════════}}$
