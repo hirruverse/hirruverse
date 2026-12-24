@@ -30,7 +30,7 @@ $\color{#c7e4dc}{\textsf{" 𝒴𝑜𝓊 𝓇𝓊𝒾𝓃𝑒𝒹 𝓎𝑜𝓊�
    <p align="right">
    link here (wip)
    </p>
- [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=The+five+boxing+wizards+jump+quickly)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Corinthia&size=40&pause=900&delay=10&color=C7E4DC&center=true&width=435&lines=%22+You+ruined+your+own+life+!+%22" alt="Typing SVG" /></a>
   <br><br>
  txt
   <br><br>
