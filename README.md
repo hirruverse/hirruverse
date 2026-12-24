@@ -5,6 +5,6 @@
 <br><br>
 <br><br>
 <p align="center">
- *" You left me behind, you jerk! It was supposed to be us forever. You ruined my life! "*
+ " 𝙔𝙤𝙪 𝙡𝙚𝙛𝙩 𝙢𝙚 𝙗𝙚𝙝𝙞𝙣𝙙, 𝙮𝙤𝙪 𝙟𝙚𝙧𝙠! 𝙄𝙩 𝙬𝙖𝙨 𝙨𝙪𝙥𝙥𝙤𝙨𝙚𝙙 𝙩𝙤 𝙗𝙚 𝙪𝙨 𝙛𝙤𝙧𝙚𝙫𝙚𝙧. 𝙔𝙤𝙪 𝙧𝙪𝙞𝙣𝙚𝙙 𝙢𝙮 𝙡𝙞𝙛𝙚! "
   </p>
 
