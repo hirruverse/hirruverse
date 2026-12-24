@@ -2,7 +2,7 @@
 $\color{#9c3734}{\textsf{- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 𝘤𝘰𝘮𝘱𝘶𝘵𝘦𝘳𝘴 / 𝘭𝘢𝘱𝘵𝘰𝘱 -}}$
 </p>
 <br><br>
-<img width="1950" height="1706" alt="divider" src="https://github.com/user-attachments/assets/2c5de782-8098-4fe0-ac12-11d1f263546d" />
+<img alt="divider" src="https://github.com/user-attachments/assets/2c5de782-8098-4fe0-ac12-11d1f263546d" />
 <p align="center">
 $\Large\color{#C7E4DC}{\textsf{════════════════════════════════════════════════════════════════════}}$
   <br><br>
@@ -20,7 +20,7 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
   <br><br>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Tangerine&size=28&duration=3210&pause=20&delay=10&color=C7E4DC&vCenter=true&width=435&lines=%22+...+%22;%22+...+%22;%22+...+%22;%22+You+ruined+your+own+life+!+%22" alt="Typing SVG" /></a>
 </p>
-<img width="2016" height="1496" alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
+<img alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
 <p align="center">
 link
   </p>
@@ -42,4 +42,4 @@ link
   <br><br>
  txt
  <br><br>
-<img width="1989" height="1024" alt="divider bottom" src="https://github.com/user-attachments/assets/7842283c-50b7-4a7e-8713-58ae0fc538b8" />
+<img alt="divider bottom" src="https://github.com/user-attachments/assets/7842283c-50b7-4a7e-8713-58ae0fc538b8" />
