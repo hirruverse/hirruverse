@@ -21,17 +21,13 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Tangerine&size=28&duration=3210&pause=20&delay=10&color=C7E4DC&vCenter=true&width=435&lines=%22+...+%22;%22+...+%22;%22+...+%22;%22+You+ruined+your+own+life+!+%22" alt="Typing SVG" /></a>
 </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/92afa1cc-7bfc-495d-acad-041c8321e8c1" />
- <br><br>
+Links!
   <a href="https://click-this.straw.page/">
   <img src="strawpage.png" alt="ata" width="300"></a>
    <a href="https://rentry.co/mystery-shack-r">
   <img src="rentry.png" alt="ata" width="300"></a>
   <a href="https://hirru.atabook.org/">
   <img src="atabook.png" alt="ata" width="300"></a>
- 
-   
-   <p align="right">
-   </p>
   <br><br>
  txt
   <br><br>
