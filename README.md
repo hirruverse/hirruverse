@@ -23,7 +23,10 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/92afa1cc-7bfc-495d-acad-041c8321e8c1" />
  <br><br>
-  link here (wip)
+  <a href="https://example.com">
+  <img src=<img width="736" height="736" alt="stars" src="https://github.com/user-attachments/assets/bb07f0f4-9870-42ac-b86d-b1077eb746d6" />
+
+</a>
   <p align="center">
  link here (wip)
    </p>
