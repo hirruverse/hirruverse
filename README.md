@@ -20,15 +20,15 @@ $\color{#c7e4dc}{\textsf{" 𝒴𝑜𝓊 𝓇𝓊𝒾𝓃𝑒𝒹 𝓎𝑜𝓊�
    link here (wip)
    </p>
  txt
+  <br><br>
  txt
+  <br><br>
  txt
+  <br><br>
  txt
+  <br><br>
  txt
+  <br><br>
  txt
- txt
- txt
- txt
- txt
- txt
- txt
+ <br><br>
 <img alt="divider bottom" src="https://github.com/user-attachments/assets/9ab168f7-880e-4e33-b86b-aceb5b3abd9d" />
