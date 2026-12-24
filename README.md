@@ -1,5 +1,5 @@
 <p align="center">
-- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 𝘤𝘰𝘮𝘱𝘶𝘵𝘦𝘳𝘴 / 𝘭𝘢𝘱𝘵𝘰𝘱 -
+$\color{#9c3734}{\textsf{- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 𝘤𝘰𝘮𝘱𝘶𝘵𝘦𝘳𝘴 / 𝘭𝘢𝘱𝘵𝘰𝘱 -}}$
 </p>
 <br><br>
 <img alt="divider" src="https://github.com/user-attachments/assets/647445f9-2b45-40b7-801d-5027a42e6433" />
