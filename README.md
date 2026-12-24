@@ -4,11 +4,11 @@ $\color{#9c3734}{\textsf{- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 �
 <br><br>
 <img alt="divider" src="https://github.com/user-attachments/assets/647445f9-2b45-40b7-801d-5027a42e6433" />
 <p align="center">
-$\Large\color{#9c3734}{\textsf{════════════════════════════════════════════════════════════════════}}$
+$\Large\color{#C7E4DC}{\textsf{════════════════════════════════════════════════════════════════════}}$
   <br><br>
- $\Large\color{#C7E4DC}{\textsf{✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ .}}$
+ $\Large\color{#9c3734}{\textsf{✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ .}}$
   <br><br>
- $\Large\color{#9c3734}{\textsf{︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹}}$
+ $\Large\color{#C7E4DC}{\textsf{︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹}}$
 </p>
 <p align="center">
 <img width="140" src="https://komarev.com/ghpvc/?username=your-github-username&label=Stan+O'+War&color=451d2d">
