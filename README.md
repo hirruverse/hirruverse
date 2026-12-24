@@ -2,6 +2,5 @@
 <p align="center">
 <img width="140" src="https://komarev.com/ghpvc/?username=your-github-username&label=Stan+O'+War&color=451d2d">
 </p>
-$\small{\textsf{ }}$
-
+<br><br>
 
