@@ -19,3 +19,11 @@ $\color{#c7e4dc}{\textsf{" 𝒴𝑜𝓊 𝓇𝓊𝒾𝓃𝑒𝒹 𝓎𝑜𝓊�
    <p align="right">
    link here (wip)
    </p>
+   txt
+   txt
+   txt
+   txt
+   txt
+   txt
+   txt
+<img width="2048" height="2048" alt="divider bottom" src="https://github.com/user-attachments/assets/9ab168f7-880e-4e33-b86b-aceb5b3abd9d" />
