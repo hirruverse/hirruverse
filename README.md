@@ -10,5 +10,4 @@
  <br><br>
 $\color{#c7e4dc}{\textsf{" 𝒴𝑜𝓊 𝓇𝓊𝒾𝓃𝑒𝒹 𝓎𝑜𝓊𝓇 𝑜𝓌𝓃 𝓁𝒾𝒻𝑒! "}}$
   </p>
-<br><br>
 <img alt="intro" src="https://github.com/user-attachments/assets/92afa1cc-7bfc-495d-acad-041c8321e8c1" />
