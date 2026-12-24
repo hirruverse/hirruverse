@@ -16,8 +16,8 @@ $\Large{\textsf{═════════════════════�
 <br><br>
 <br><br>
 <p align="center">
- $\color{#5e3344}{\textsf{" 𝙔𝙤𝙪 𝙡𝙚𝙛𝙩 𝙢𝙚 𝙗𝙚𝙝𝙞𝙣𝙙, 𝙮𝙤𝙪 𝙟𝙚𝙧𝙠! 𝙄𝙩 𝙬𝙖𝙨 𝙨𝙪𝙥𝙥𝙤𝙨𝙚𝙙 𝙩𝙤 𝙗𝙚 𝙪𝙨 𝙛𝙤𝙧𝙚𝙫𝙚𝙧. 𝙔𝙤𝙪 𝙧𝙪𝙞𝙣𝙚𝙙 𝙢𝙮 𝙡𝙞𝙛𝙚! "}}$
- <br><br>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Schoolbell&size=40&pause=900&delay=10&color=5E3344&vCenter=true&width=435&lines=%22+You+left+me+behind%2C+you+jerk!+It+was+supposed+to+be+us+forever.+You+ruined+my+life+!+%22" alt="Typing SVG" /></a> 
+  <br><br>
  <br><br>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Corinthia&size=40&pause=900&delay=10&color=C7E4DC&center=true&width=435&lines=%22+You+ruined+your+own+life+!+%22" alt="Typing SVG" /></a>  
 </p>
