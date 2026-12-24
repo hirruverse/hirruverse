@@ -22,13 +22,13 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/92afa1cc-7bfc-495d-acad-041c8321e8c1" />
  <br><br>
-<a href="https://hirru.atabook.org/">
-  <img src="stars.png" alt="lala" width="300"></a>
+link here
   <p align="center">
  link here (wip)
    </p>
    <p align="right">
-   link here (wip)
+  <a href="https://hirru.atabook.org/">
+  <img src="atabook.png" alt="ata" width="300"></a>
    </p>
   <br><br>
  txt
