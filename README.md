@@ -25,12 +25,14 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 link
   </p>
  <br><br>
+ <p align="center">
   <a href="https://click-this.straw.page/">
   <img src="strawpage.png" alt="ata" width="279"></a>
    <a href="https://rentry.co/mystery-shack-r">
   <img src="rentry.png" alt="ata" width="279"></a>
   <a href="https://hirru.atabook.org/">
   <img src="atabook.png" alt="ata" width="279"></a>
+  </p>
   <br><br>
  txt
   <br><br>
