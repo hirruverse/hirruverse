@@ -26,11 +26,11 @@ link
   </p>
  <br><br>
   <a href="https://click-this.straw.page/">
-  <img src="strawpage.png" alt="ata" width="300"></a>
+  <img src="strawpage.png" alt="ata" width="100"></a>
    <a href="https://rentry.co/mystery-shack-r">
-  <img src="rentry.png" alt="ata" width="300"></a>
+  <img src="rentry.png" alt="ata" width="100"></a>
   <a href="https://hirru.atabook.org/">
-  <img src="atabook.png" alt="ata" width="300"></a>
+  <img src="atabook.png" alt="ata" width="100"></a>
   <br><br>
  txt
   <br><br>
