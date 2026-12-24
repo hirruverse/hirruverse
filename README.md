@@ -19,8 +19,8 @@ $\Large{\textsf{═════════════════════�
  $\color{#5e3344}{\textsf{" 𝙔𝙤𝙪 𝙡𝙚𝙛𝙩 𝙢𝙚 𝙗𝙚𝙝𝙞𝙣𝙙, 𝙮𝙤𝙪 𝙟𝙚𝙧𝙠! 𝙄𝙩 𝙬𝙖𝙨 𝙨𝙪𝙥𝙥𝙤𝙨𝙚𝙙 𝙩𝙤 𝙗𝙚 𝙪𝙨 𝙛𝙤𝙧𝙚𝙫𝙚𝙧. 𝙔𝙤𝙪 𝙧𝙪𝙞𝙣𝙚𝙙 𝙢𝙮 𝙡𝙞𝙛𝙚! "}}$
  <br><br>
  <br><br>
-$\color{#c7e4dc}{\textsf{" 𝒴𝑜𝓊 𝓇𝓊𝒾𝓃𝑒𝒹 𝓎𝑜𝓊𝓇 𝑜𝓌𝓃 𝓁𝒾𝒻𝑒! "}}$
-  </p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Corinthia&size=40&pause=900&delay=10&color=C7E4DC&center=true&width=435&lines=%22+You+ruined+your+own+life+!+%22" alt="Typing SVG" /></a>  
+</p>
 <img alt="intro" src="https://github.com/user-attachments/assets/92afa1cc-7bfc-495d-acad-041c8321e8c1" />
  <br><br>
   link here (wip)
@@ -30,7 +30,6 @@ $\color{#c7e4dc}{\textsf{" 𝒴𝑜𝓊 𝓇𝓊𝒾𝓃𝑒𝒹 𝓎𝑜𝓊�
    <p align="right">
    link here (wip)
    </p>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Corinthia&size=40&pause=900&delay=10&color=C7E4DC&center=true&width=435&lines=%22+You+ruined+your+own+life+!+%22" alt="Typing SVG" /></a>
   <br><br>
  txt
   <br><br>
