@@ -25,7 +25,8 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
   <a href="https://click-this.straw.page/">
   <img src="strawpage.png" alt="ata" width="300"></a>
   <p align="center">
- link here (wip)
+  <a href="https://rentry.co/mystery-shack-r">
+  <img src="rentry.png" alt="ata" width="300"></a>
    </p>
    <p align="right">
   <a href="https://hirru.atabook.org/">
