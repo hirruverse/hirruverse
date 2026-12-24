@@ -5,6 +5,7 @@
 <br><br>
 <br><br>
 <p align="center">
-<img width="70" height="70" alt="intro" src="https://github.com/user-attachments/assets/62094f3e-8b68-4e72-8f33-5134b6e019fd" /> You left me behind, you jerk! It was supposed to be us forever. You ruined my life!
+<img width="735" height="474" alt="stanley text" src="https://github.com/user-attachments/assets/61b999fc-54ea-4d53-94cf-ce754ed00eb2" />
+ You left me behind, you jerk! It was supposed to be us forever. You ruined my life!
   </p>
 
