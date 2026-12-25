@@ -36,7 +36,7 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 <br><br>
 <br><br>
 <p align="center">
-<img alt="smaller intro" src="https://github.com/user-attachments/assets/d8809c66-74b0-4535-91e4-53e31f17b90c" />
+<img alt="smaller intro" src="https://github.com/user-attachments/assets/4504e3bc-428d-4349-8a40-ca9bea73067d" />
   </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
 <p align="center">
