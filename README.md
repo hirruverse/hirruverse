@@ -26,11 +26,15 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 <br><br>
 <br><br>
 <p align="center">
+$\Large\color{#C7E4DC}{\textsf{════════════════════════════════════════════════════════════════════}}$
+  <br><br>
+ $\Large\color{#9c3734}{\textsf{✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ .}}$
+  <br><br>
+ $\Large\color{#C7E4DC}{\textsf{︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹}}$
+</p>
+<p align="center">
 <img alt="intro title" src="https://github.com/user-attachments/assets/179f5d6e-e1d8-4faa-8814-4b535230db75" />
   </p>
-  <p align="center">
-  𓎢𓎠𓎟𓎠𓎡
-</p>
 <img alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
 <p align="center">
 link
