@@ -48,7 +48,7 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
   <br><br>
     <br><br>
     <br><br>
-  Link
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Handlee&size=30&duration=2000&pause=1000&color=D1E9E2&width=435&lines=Clickable+pictures+below+!" alt="Typing SVG" /></a>
   </p>
   <br><br>
  <br><br>
