@@ -17,7 +17,7 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
 <br><br>
 <br><br>
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Schoolbell&size=28&duration=3210&pause=20&delay=10&color=451D2D&vCenter=true&width=435&lines=%22+You+left+me+behind%2C+you+jerk+!+%22;%22+It+was+supposed+to+be+us+forever.+%22;%22+You+ruined+my+life+!+%22;%22+...+%22" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Schoolbell&size=28&duration=3210&pause=20&delay=10&color=6F2631&vCenter=true&width=435&lines=%22+You+left+me+behind%2C+you+jerk+!+%22;%22+It+was+supposed+to+be+us+forever.+%22;%22+You+ruined+my+life+!+%22;%22+...+%22" alt="Typing SVG" /></a>
   </p>
   <br><br>
   <p align="center">
