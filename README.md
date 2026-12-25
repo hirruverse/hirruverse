@@ -40,7 +40,8 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
   </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
 <p align="center">
-link
+
+  $\Large\color{#C7E4DC}{\textsf{🏻‎🏼‎🏽‎🏾🏿}}$
   </p>
  <br><br>
  <p align="center">
