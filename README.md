@@ -34,6 +34,10 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 </p>
 <br><br>
 <br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
 <p align="center">
 <img alt="intro title" src="https://github.com/user-attachments/assets/179f5d6e-e1d8-4faa-8814-4b535230db75" />
   </p>
