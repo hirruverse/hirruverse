@@ -45,9 +45,11 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
    $\Large\color{#451d2d}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#d1e9e2}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#451d2d}{\textsf{︶⊹︶}}$
   <br><br>
  $\Large\color{#451d2d}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#d1e9e2}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#451d2d}{\textsf{︶⊹︶}}$
+  </p>
   <br><br>
     <br><br>
     <br><br>
+    <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Handlee&size=30&duration=2000&pause=1000&color=D1E9E2&width=435&lines=Clickable+pictures+below+!" alt="Typing SVG" /></a>
   </p>
   <br><br>
