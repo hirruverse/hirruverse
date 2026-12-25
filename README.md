@@ -41,10 +41,10 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 <img alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
 <br><br>
 <br><br>
-<br><br>
 <p align="center">
 $\Large\color{#C7E4DC}{\textsf{🏻‎🏼‎🏽‎🏾🏿}}$
   </p>
+  <br><br>
  <br><br>
  <p align="center">
   <a href="https://click-this.straw.page/">
