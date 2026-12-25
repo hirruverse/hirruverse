@@ -63,6 +63,7 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
   <img src="atabook.png" alt="ata" width="279"></a>
   </p>
   <br><br>
+  <p align="center">
  txt
   <br><br>
  txt
@@ -72,5 +73,6 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
  txt
   <br><br>
  txt
+  </p>
  <br><br>
 <img alt="divider bottom" src="https://github.com/user-attachments/assets/7842283c-50b7-4a7e-8713-58ae0fc538b8" />
