@@ -50,7 +50,7 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
     <br><br>
     <br><br>
     <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Handlee&size=30&duration=2000&pause=1000&color=D1E9E2&width=435&lines=Clickable+pictures+below+!" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Handlee&size=31&duration=2000&pause=1000&color=D1E9E2&width=435&lines=Clickable+pictures+below%2C+have+fun+!" alt="Typing SVG" /></a>
   </p>
   <br><br>
  <br><br>
