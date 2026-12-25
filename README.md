@@ -3,7 +3,7 @@ $\color{#9c3734}{\textsf{- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 �
 </p>
 <img alt="divider" src="https://github.com/user-attachments/assets/2c5de782-8098-4fe0-ac12-11d1f263546d" />
 <p align="center">
-$\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{═════}}\color{#9c3734}{\textsf{═════}}\color{#4aa3b1}{\textsf{═════}}\color{#66ccc9}{\textsf{═════}}\color{#acebda}{\textsf{════}}\color{#d1e9e2}{\textsf{═══}}\color{#acebda}{\textsf{════}}════════════════════════════
+$\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{═════}}\color{#9c3734}{\textsf{═════}}\color{#4aa3b1}{\textsf{═════}}\color{#66ccc9}{\textsf{═════}}\color{#acebda}{\textsf{════}}\color{#d1e9e2}{\textsf{═══}}\color{#acebda}{\textsf{════}}$════════════════════════════
   <br><br>
  $\Large\color{#9c3734}{\textsf{✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ .}}$
   <br><br>
