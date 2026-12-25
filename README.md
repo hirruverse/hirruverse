@@ -3,7 +3,7 @@ $\color{#9c3734}{\textsf{- 𝘉𝘦𝘴𝘵 𝘷𝘪𝘦𝘸𝘦𝘥 𝘰𝘯 �
 </p>
 <img alt="divider" src="https://github.com/user-attachments/assets/2c5de782-8098-4fe0-ac12-11d1f263546d" />
 <p align="center">
-$\Large\color{#451d2d}{\textsf{═════}}$ $\Large\color{#6f2631}{/textsf{═════}═══════════════════════[═══]═══════════════════════════════}}$
+$\Large\color{#451d2d}{\textsf{═════}}$$\Large\color{#6f2631}{/textsf{═════}}$═══════════════════════[═══]═══════════════════════════════
   <br><br>
  $\Large\color{#9c3734}{\textsf{✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ .}}$
   <br><br>
