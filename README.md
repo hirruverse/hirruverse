@@ -26,7 +26,7 @@ $\Large\color{#C7E4DC}{\textsf{════════════════�
 <br><br>
 <br><br>
 <p align="center">
-insert big title called "intro" (wip)
+<img width="484" height="250" alt="intro title" src="https://github.com/user-attachments/assets/179f5d6e-e1d8-4faa-8814-4b535230db75" />
 </p>
 <img alt="intro" src="https://github.com/user-attachments/assets/f3855ad7-27e6-487f-a8aa-33521be486d2" />
 <p align="center">
