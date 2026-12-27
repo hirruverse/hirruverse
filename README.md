@@ -9,8 +9,6 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
   <br><br>
  $\Large\color{#451d2d}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#d1e9e2}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#451d2d}{\textsf{︶⊹︶}}$
 </p>
-<br><br>
-<br><br>
 <p align="center">
 <img alt="Static Badge" src="https://img.shields.io/badge/Stan_O'_War%26-A_Tale_of_Two_Stans-c7e4dc%3FlabelColor%3D451d2d%26style%3Dplastic?style=plastic&label=Stan%20O'%20War&labelColor=451d2d&color=c7e4dc">
 </p>
