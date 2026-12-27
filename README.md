@@ -11,7 +11,7 @@ $\Large\color{#552426}{\textsf{═════}}\color{#5a3333}{\textsf{══�
 </p>
 <br><br>
 <p align="center">
-<img alt="Static Badge" src="https://img.shields.io/badge/Stan_O'_War%26-A_Tale_of_Two_Stans-c7e4dc%3FlabelColor%3D451d2d%26style%3Dplastic?style=plastic&label=Stan%20O'%20War&labelColor=451d2d&color=c7e4dc">
+<img alt="Static Badge" src="https://img.shields.io/badge/Stan_O'_War%26-A_Tale_of_Two_Stans-552426%3FlabelColor%3D97a19c%26style%3Dplastic?style=plastic&label=Stan%20O'%20War&labelColor=451d2d&color=c7e4dc">
 </p>
 <br><br>
 <p align="center">
