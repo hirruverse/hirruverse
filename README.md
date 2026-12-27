@@ -39,11 +39,11 @@ $\Large\color{#552426}{\textsf{︶⊹︶}}\color{#5a3333}{\textsf{︶୨୧︶}}
   <br><br>
 $\Large\color{#552426}{\textsf{︶⊹︶}}\color{#5a3333}{\textsf{︶୨୧︶}}\color{#624a48}{\textsf{︶⊹︶}}\color{#6b5e5b}{\textsf{︶⊹︶}}\color{#97a19c}{\textsf{︶୨୧︶}}\color{#a3b9b3}{\textsf{︶⊹︶}}\color{#a3b9b3}{\textsf{︶⊹︶}}\color{#d9f6ee}{\textsf{︶୨୧︶}}\color{#a3b9b3}{\textsf{︶⊹︶}}\color{#a3b9b3}{\textsf{︶⊹︶}}\color{#97a19c}{\textsf{︶୨୧︶}}\color{#6b5e5b}{\textsf{︶⊹︶}}\color{#624a48}{\textsf{︶⊹︶}}\color{#5a3333}{\textsf{︶୨୧︶}}\color{#552426}{\textsf{︶⊹︶}}$
   </p>
-   <br><br>
     <br><br>
     <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Handlee&size=31&duration=2000&pause=1000&color=A3B9B3&width=435&lines=Clickable+pictures+below%2C+have+fun+!" alt="Typing SVG" /></a>
   </p>
+   <br><br>
  <p align="center">
   <a href="https://click-this.straw.page/">
   <img src="strawpage.png" alt="ata" width="279"></a>
