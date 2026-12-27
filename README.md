@@ -14,7 +14,6 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
 <img alt="Static Badge" src="https://img.shields.io/badge/Stan_O'_War%26-A_Tale_of_Two_Stans-c7e4dc%3FlabelColor%3D451d2d%26style%3Dplastic?style=plastic&label=Stan%20O'%20War&labelColor=451d2d&color=c7e4dc">
 </p>
 <br><br>
-<br><br>
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Schoolbell&size=28&duration=3210&pause=20&delay=10&color=6F2631&vCenter=true&width=435&lines=%22+You+left+me+behind%2C+you+jerk+!+%22;%22+It+was+supposed+to+be+us+forever.+%22;%22+You+ruined+my+life+!+%22;%22+...+%22" alt="Typing SVG" /></a>
   </p>
