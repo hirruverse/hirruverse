@@ -29,9 +29,6 @@ $\Large\color{#451d2d}{\textsf{═════}}\color{#6f2631}{\textsf{══�
   <br><br>
  $\Large\color{#451d2d}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#d1e9e2}{\textsf{︶୨୧︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#acebda}{\textsf{︶⊹︶}}\color{#66ccc9}{\textsf{︶୨୧︶}}\color{#4aa3b1}{\textsf{︶⊹︶}}\color{#9c3734}{\textsf{︶⊹︶}}\color{#6f2631}{\textsf{︶୨୧︶}}\color{#451d2d}{\textsf{︶⊹︶}}$
 </p>
-<br><br>
-<br><br>
-<br><br>
 <p align="center">
 <img alt="smaller intro" src="https://github.com/user-attachments/assets/4504e3bc-428d-4349-8a40-ca9bea73067d" />
   </p>
