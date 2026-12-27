@@ -43,7 +43,6 @@ $\Large\color{#552426}{\textsf{︶⊹︶}}\color{#5a3333}{\textsf{︶୨୧︶}}
     <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Handlee&size=31&duration=2000&pause=1000&color=A3B9B3&width=435&lines=Clickable+pictures+below%2C+have+fun+!" alt="Typing SVG" /></a>
   </p>
-   <br><br>
  <p align="center">
   <a href="https://click-this.straw.page/">
   <img src="strawpage.png" alt="ata" width="279"></a>
