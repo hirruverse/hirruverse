@@ -57,7 +57,7 @@ $\Large\color{#552426}{\textsf{︶⊹︶}}\color{#5a3333}{\textsf{︶୨୧︶}}
     <br><br>
 $\color{#a3b9b3}{\textsf{\textit{𝘐𝘯𝘵 𝘧𝘳𝘦𝘦𝘭𝘺 ! 𝘐'𝘮 𝘢𝘭𝘸𝘢𝘺𝘴 𝘰𝘱𝘦𝘯 𝘧𝘰𝘳}\underline{\textit{ 𝘤+𝘩}}\textit{, 𝘴𝘰 𝘤𝘰𝘮𝘦 𝘢𝘯𝘥 𝘤𝘶𝘥𝘥𝘭𝘦 𝘸𝘪𝘵𝘩 𝘮𝘦 𝘪𝘯 𝘗𝘛} \textasciicircum.\textasciicircum}}$
   <br><br>
-$\color{#97a19c}{\textsf{\textit{𝘪𝘸𝘦𝘤 / 𝘥𝘯𝘪𝘶𝘧 𝘪𝘧 𝘺𝘰𝘶'𝘳𝘦} \underline{\textit{𝘣𝘦𝘭𝘰𝘸 14}}\textit{ 𝘰𝘳 }\underline{\texit{𝘰𝘷𝘦𝘳 20+}}}}$
+$\color{#97a19c}{\textsf{\textit{𝘪𝘸𝘦𝘤 / 𝘥𝘯𝘪𝘶𝘧 𝘪𝘧 𝘺𝘰𝘶'𝘳𝘦} \underline{\textit{𝘣𝘦𝘭𝘰𝘸 14}}\textit{ 𝘰𝘳 }\underline{\textit{𝘰𝘷𝘦𝘳 20+}}}}$
     <br><br>
   </p>
 <img alt="divider bottom" src="https://github.com/user-attachments/assets/7842283c-50b7-4a7e-8713-58ae0fc538b8" />
