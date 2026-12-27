@@ -51,7 +51,6 @@ $\Large\color{#552426}{\textsf{︶⊹︶}}\color{#5a3333}{\textsf{︶୨୧︶}}
   <a href="https://hirru.atabook.org/">
   <img src="atabook.png" alt="ata" width="279"></a>
   </p>
-  <br><br>
   <p align="center">
 𝘐𝘯𝘵 𝘧𝘳𝘦𝘦𝘭𝘺 ! 𝘐'𝘮 𝘢𝘭𝘸𝘢𝘺𝘴 𝘰𝘱𝘦𝘯 𝘧𝘰𝘳 <ins>𝘤+𝘩</ins>, 𝘴𝘰 𝘤𝘰𝘮𝘦 𝘢𝘯𝘥 𝘤𝘶𝘥𝘥𝘭𝘦 𝘸𝘪𝘵𝘩 𝘮𝘦 𝘪𝘯 𝘗𝘛 ^.^
   <br><br>
